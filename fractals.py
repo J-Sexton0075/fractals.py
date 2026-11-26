@@ -28,7 +28,7 @@ class Corner():
 
 class Generator():
     corners : list[Corner]
-    ratio : float ## unused right now
+    ratio : float 
 
     def __init__(self, corners : list[Corner], ratio : float):
         self.corners = corners
